@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>REDROOM // Unlisted Directory</title>
+  <link rel="stylesheet" href="src/styles.css">
+  <script src="src/main.js" defer></script>
+</head>
+<body>
+  <div class="warning"><b>●</b> FICTIONAL MOCK MARKET // NOTHING HERE IS REAL <span>GUEST SESSION 0001</span></div>
+  <header>
+    <a class="brand" href="#"><b>R</b><span><strong>REDROOM</strong><small>UNLISTED DIRECTORY / v.09</small></span></a>
+    <nav><a href="#directory">DIRECTORY</a><a href="#terminal">CONSOLE</a><a href="#safety">SAFETY</a></nav>
+    <button class="outline" id="terminalJump">[ OPEN TERMINAL ]</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <small class="eyebrow">/// ARCHIVE NODE 07 — ACCESS GRANTED</small>
+        <h1>THE INTERNET'S<br><em>BACK ALLEY.</em></h1>
+        <p>A fictional directory of suspicious-looking curiosities. Browse the noise. No accounts, downloads, or real vendors.</p>
+        <a class="redbtn" href="#directory">BROWSE INDEX ↘</a>
+        <button class="textbtn" id="random">[ RANDOM ENTRY ]</button>
+      </div>
+      <pre class="ascii">┌────────────────────┐
+│ ACCESS // 09-77    │
+│ NODE: REDROOM      │
+│ STATUS: UNSTABLE   │
+│ ███████░░ 73%      │
+└────────────────────┘
+ENCRYPTION: IMAGINARY</pre>
+    </section>
+    <div class="ticker">! PROP WEBSITE ! / ALL ENTRIES ARE FICTION / NO FILES OR SERVICES PROVIDED / NO PAYMENTS / ! PROP WEBSITE !</div>
+    <section class="stats">
+      <div><small>INDEXED ENTRIES</small><strong id="count">012</strong></div>
+      <div><small>ACTIVE NODES</small><strong>07 <i>●</i></strong></div>
+      <div><small>INDEX PING</small><strong id="clock">--:--:--</strong></div>
+      <div><small>TRUST SCORE</small><strong class="red">0 / 100</strong></div>
+    </section>
+
+    <section class="directory" id="directory">
+      <div class="sectionhead"><div><small class="eyebrow">/// DIRECTORY</small><h2>THE INDEX <span>↓</span></h2></div>
+        <label class="search">⌕ <input id="search" placeholder="Search archive..." autocomplete="off"></label>
+      </div>
+      <div class="filters">
+        <button class="active" data-filter="all">ALL</button><button data-filter="files">FILES</button>
+        <button data-filter="services">SERVICES</button><button data-filter="tools">TOOLS</button><button data-filter="oddities">ODDITIES</button>
+      </div>
+      <div class="grid" id="grid"></div><div id="empty" hidden>NO MATCHES — TRY ANOTHER QUERY</div>
+    </section>
+
+    <section class="terminal" id="terminal">
+      <div class="termhead">REDROOM://LOCAL_CONSOLE <span>● MOCK</span></div>
+      <div id="output"><p><b>guest@redroom</b>: welcome to the directory.</p><p>Type <strong>help</strong> to see pretend commands.</p></div>
+      <form id="cmdform"><span>guest@redroom:~$</span><input id="cmd" autocomplete="off" placeholder="help"><button>ENTER</button></form>
+    </section>
+
+    <section class="safety" id="safety">
+      <b class="mark">!</b><div><small class="eyebrow">READ BEFORE BROWSING</small><h2>IT'S ALL MAKE-BELIEVE.</h2>
+      <p>Listing names, ratings, comments and activity counters are fictional. Buttons do not link to external services, downloads, purchases or sign-in pages. Don't enter personal information.</p></div>
+    </section>
+  </main>
+  <footer><span>REDROOM DIRECTORY // MOCK BUILD</span><span>MADE FOR THE VIBE. NOT THE CRIME.</span><span>© 2026 — 0 REAL LISTINGS</span></footer>
+</body>
+</html>
